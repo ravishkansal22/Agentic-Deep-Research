@@ -63,19 +63,19 @@ python evaluation/ablation_table.py
 
 ```
 Research Intern/
-├── .env                          # API keys (gitignored)
-├── .env.example                  # Template
+├── .env                        
+├── .env.example                 
 ├── requirements.txt
 ├── README.md
 │
 ├── data/
-│   ├── papers/                   # Downloaded PDFs
-│   ├── metadata.json             # arXiv metadata
-│   ├── chunks.json               # Text chunks with provenance
-│   └── faiss_index/              # FAISS index + BM25 pickle
+│   ├── papers/                   
+│   ├── metadata.json           
+│   ├── chunks.json              
+│   └── faiss_index/           
 │
 ├── eval/
-│   ├── questions.jsonl           # 30 evaluation questions
+│   ├── questions.jsonl        
 │   └── SUBMISSION_FORMAT.md
 │
 ├── predictions/
@@ -88,36 +88,36 @@ Research Intern/
 │   └── no_citation_verifier.jsonl
 │
 ├── scraper/
-│   ├── arxiv_collector.py        # arXiv API search + PDF download
-│   ├── pdf_parser.py             # PyMuPDF text extraction
-│   └── chunker.py                # Sliding-window chunker
+│   ├── arxiv_collector.py       
+│   ├── pdf_parser.py             
+│   └── chunker.py              
 │
 ├── retrieval/
-│   ├── embedder.py               # BAAI/bge-small-en-v1.5
-│   ├── faiss_store.py            # FAISS index
-│   ├── bm25_store.py             # BM25 index
-│   ├── hybrid_retriever.py       # RRF fusion
-│   ├── reranker.py               # Cross-encoder reranker
-│   └── build_index.py            # One-shot index builder
+│   ├── embedder.py             
+│   ├── faiss_store.py       
+│   ├── bm25_store.py             
+│   ├── hybrid_retriever.py       
+│   ├── reranker.py               
+│   └── build_index.py           
 │
 ├── agent/
-│   ├── configs.py                # Ablation feature flags
-│   ├── planner.py                # Question decomposition
-│   ├── retriever_node.py         # Retrieval orchestration
-│   ├── reflector.py              # Evidence sufficiency judge
-│   ├── synthesizer.py            # Grounded answer generation
-│   ├── citation_verifier.py      # Citation verification
-│   └── graph.py                  # LangGraph state machine
+│   ├── configs.py                
+│   ├── planner.py               
+│   ├── retriever_node.py         
+│   ├── reflector.py              
+│   ├── synthesizer.py            
+│   ├── citation_verifier.py     
+│   └── graph.py                  \
 │
 ├── evaluation/
-│   ├── run_eval.py               # Main evaluation runner
-│   ├── metrics.py                # Citation precision/recall/latency
-│   ├── llm_judge.py              # LLM-as-judge scoring
-│   └── ablation_table.py         # Summary table generator
+│   ├── run_eval.py              
+│   ├── metrics.py              
+│   ├── llm_judge.py             
+│   └── ablation_table.py       
 │
 └── report/
-    ├── report.md                 # Technical report
-    └── figures/                  # Ablation charts
+    ├── report.md                
+    └── figures/                  
 ```
 
 ---
