@@ -1,0 +1,8 @@
+avg_citation_precision,avg_citation_recall,avg_faithfulness,avg_latency_s,avg_tool_calls,avg_n_citations,avg_n_chunks_retrieved,avg_reflection_iterations,avg_answer_length,n_questions,config,avg_judge_accuracy,avg_judge_faithfulness,n_valid,n_total
+1.0,0.0137,0.9412,16.4426,4.7059,0.1471,16.0588,1.0,1545.1765,34,no_reranker,3.059,1.441,34,34
+1.0,0.0123,0.9412,19.2524,4.5882,0.0882,15.5294,1.0,1514.7941,34,full_agent,3.0,1.441,34,34
+1.0,0.017,0.9706,12.7268,4.5294,0.0588,14.9706,0.0,1583.2353,34,no_reflector,3.0,1.529,34,34
+1.0,0.0086,0.9412,17.6718,4.7059,0.0882,15.0882,1.0,1642.7353,34,no_hybrid,3.0,1.471,34,34
+1.0,0.0221,1.0,18.5556,4.5294,0.2353,15.0294,1.0,1718.3235,34,no_citation_verifier,3.0,1.559,34,34
+1.0,0.0338,1.0,9.6368,1.0,0.1081,5.0,0.0,1322.7838,37,baseline_rag,2.946,1.324,37,37
+1.0,0.0265,0.9618,10.8215,1.0,0.0882,5.0,1.0,1340.1765,34,no_planner,2.941,1.441,34,34

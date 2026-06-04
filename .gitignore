@@ -1,0 +1,39 @@
+# .gitignore for Agentic Deep Research System
+
+# Environment / secrets
+.env
+
+# Data (large files — commit metadata.json only)
+data/papers/
+data/faiss_index/
+data/chunks.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
