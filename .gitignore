@@ -2,7 +2,7 @@
 
 # Environment / secrets
 .env
-
+.env.example
 # Data (large files — commit metadata.json only)
 data/papers/
 data/faiss_index/
